@@ -18,10 +18,10 @@ npm start
 ## Screenshots
 
 ### Frontend
-![Frontend](screenshots/frontend.png)
+![Frontend](screenshot/frontend.png.png)
 
 ### Health Check
-![Health](screenshots/health.png)
+![Health](screenshot/health.png.png)
 
 ### Tests Passed
-![Tests](screenshots/test-passed.png)
+![Tests](screenshot/test-passed.png.png)

@@ -14,3 +14,14 @@ Full-stack Internship Portal with secure frontend + backend integration.
 cd backend
 npm install
 npm start
+
+## Screenshots
+
+### Frontend
+![Frontend](screenshots/frontend.png)
+
+### Health Check
+![Health](screenshots/health.png)
+
+### Tests Passed
+![Tests](screenshots/test-passed.png)

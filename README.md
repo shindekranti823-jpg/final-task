@@ -31,6 +31,7 @@ Request:
 curl -X POST http://localhost:3000/api/apply \
   -H "Content-Type: application/json" \
   -d '{"name":"Kranti","email":"kranti@example.com","internshipId":1}'
+  Response: {"success":true,"message":"Application submitted successfully"}
  
   
 ## Screenshots
